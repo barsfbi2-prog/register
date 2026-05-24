@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "barsfbi2-prog",
+    "email": "barsfbi2@gmail.com"
+  },
+  "records": {
+    "A": ["132.243.213.10"]
+  },
+  "proxied": true
+}
